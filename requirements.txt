@@ -1,0 +1,6 @@
+streamlit
+torch
+sentence-transformers
+PyPDF2
+python-docx
+pandas
